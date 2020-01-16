@@ -3,6 +3,7 @@
 ## API-specification
 public:
 * [tweetApi](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/TweetApi---api-specification)
+* [weather](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-weather)
 
 
 private:
