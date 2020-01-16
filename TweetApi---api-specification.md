@@ -1,6 +1,8 @@
 # API specifications `TweetApi`
 
-[Based on](https://idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html)
+specification formatting based on [idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html](https://idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html)
+
+The specification of the API which can be used to search the tweets that are stored within the local database of the project after they were downloaded from the [twitter API](https://developer.twitter.com/en/docs)
 
 ## Resource Descriptions
   ### Available Methods
