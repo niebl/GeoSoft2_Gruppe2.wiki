@@ -1,10 +1,6 @@
 # API specifications `TweetApi`
 
-specification formatting based on [idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html](https://idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html)
-
-The specification of the API which can be used to search the tweets that are stored within the local database of the project after they were downloaded from the [twitter API](https://developer.twitter.com/en/docs)
-
-The API being marked as private is meant to convey that it is only used within the confines of the software, and not to be used manually by a user.
+[Based on](https://idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html)
 
 ## Resource Descriptions
   ### Available Methods
@@ -91,7 +87,7 @@ localhost:3000/tweetAPI/search?bbox=55.299,3.95,47.076,16.655
 
 #### request example
 `
-localhost:3000/tweetAPI/search?bbox=-180,85,180,-85&fields=text,id_str,created_at&include=is`
+localhost:3000/tweetAPI/search?bbox=-180,85,180,-85&fields=text,id,created_at&include=is`
 
 ### response example
 ```JS
@@ -99,13 +95,13 @@ localhost:3000/tweetAPI/search?bbox=-180,85,180,-85&fields=text,id_str,created_a
     "tweets": [
         {
             "text": "where is everybody?",
-            "id_str": 1192915062618184700,
-            "created_at": "Fri Nov 08 21:21:28 +0000 2019"
+            "id": 1192915062618184700,
+            "created_at": 1565046310
         },
         {
             "text": "There is no reason for me to be here",
-            "id_str": 1192915062846207200,
-            "created_at": "Fri Nov 08 21:21:28 +0000 2019"
+            "id": 1192915062846207200,
+            "created_at": 1565049912
         }
     ]
 }
