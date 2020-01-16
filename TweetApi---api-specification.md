@@ -89,7 +89,7 @@ localhost:3000/tweetAPI/search?bbox=55.299,3.95,47.076,16.655
 
 #### request example
 `
-localhost:3000/tweetAPI/search?bbox=-180,85,180,-85&fields=text,id,created_at&include=is`
+localhost:3000/tweetAPI/search?bbox=-180,85,180,-85&fields=text,id_str,created_at&include=is`
 
 ### response example
 ```JS
