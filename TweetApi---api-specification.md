@@ -97,12 +97,12 @@ localhost:3000/tweetAPI/search?bbox=-180,85,180,-85&fields=text,id,created_at&in
     "tweets": [
         {
             "text": "where is everybody?",
-            "id": 1192915062618184700,
+            "id_str": 1192915062618184700,
             "created_at": "Fri Nov 08 21:21:28 +0000 2019"
         },
         {
             "text": "There is no reason for me to be here",
-            "id": 1192915062846207200,
+            "id_str": 1192915062846207200,
             "created_at": "Fri Nov 08 21:21:28 +0000 2019"
         }
     ]
