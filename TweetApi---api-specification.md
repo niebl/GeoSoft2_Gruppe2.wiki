@@ -4,6 +4,8 @@ specification formatting based on [idratherbewriting.com/learnapidoc/docapis_res
 
 The specification of the API which can be used to search the tweets that are stored within the local database of the project after they were downloaded from the [twitter API](https://developer.twitter.com/en/docs)
 
+The API being marked as private is meant to convey that it is only used within the confines of the software, and not to be used manually by a user.
+
 ## Resource Descriptions
   ### Available Methods
   * The API to retreive tweets `/TweetAPI`:
