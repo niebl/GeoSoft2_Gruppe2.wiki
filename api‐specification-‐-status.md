@@ -78,3 +78,17 @@ localhost:3000/status/currentprocesses?remove=true&older_than=0
     }
 ]
 ```
+
+### POST `/status/newprocess`
+#### request example
+```
+curl --location --request POST 'localhost:3000/status/newprocess' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--data-urlencode 'created_at=1578215915' \
+--data-urlencode 'message=this is a message'
+```
+
+### response example
+```
+Status successfully posted
+```
