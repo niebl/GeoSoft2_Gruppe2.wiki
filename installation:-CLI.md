@@ -1,10 +1,10 @@
 Step by step instructions to get the application started
 
 * Open the command line
-> navigate to the folder where the repository/project is downloaded into and install the dependencies
+> navigate to the folder where the repository/project is located and install the dependencies.
 
 ```
-cd "your project path"
+cd {your project path}
 npm install
 ```
 
@@ -23,16 +23,14 @@ mongo
 ```
 
 * Go back to the first command line
-> create a package.json file, install all dependencies and run the application
+> create a package.json file, and run the application
 
 ```
-npm init    //press Enter until the file is created
-npm install
 npm start
 ```
 
 * For the final step, open your browser
-> access the application
+> access the application through the following URL
 
 ```
 localhost:3000/geomergency
