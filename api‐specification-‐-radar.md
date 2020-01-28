@@ -38,4 +38,10 @@ This Endpoint serves information of the radar data provided by DWD. Following pr
 |`/radar/get1hradar`| GET |Returns all features of precipitation in the last hour, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
 |`/radar/get5mradar`| GET |Returns all features of precipitation in the last 5 minutes, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
 
+#### General Search Parameters
 
+| **Name** | **Data Type** |**Required / Optional**| **Description**|
+|----------|---------------|-----------------------|----------------|
+|bbox|number array|optional|bounding box of 4 coordinates in the WGS84 format, represented as an array of four numbers: `bbox={north},{west},{west},{south}`|
+|minimum|number|optional| Minimum level of precipitation. If value is lower then minimum it wont be returned. The data are encoded with 4 different levels of precipitation|
+|maximum|number|optional| Maximum level of precipitation. If value is higher then maximum it wont be returned. The data are encoded with 4 different levels of precipitation|
