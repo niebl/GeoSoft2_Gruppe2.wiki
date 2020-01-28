@@ -27,3 +27,15 @@ This Endpoint serves information of the radar data provided by DWD. Following pr
   * `bbox` the geographical boundaries in which the tweets are located (WGS84).
   * `min` the minimum level of precipitation of a feature 
   * `max` the maximum level of precipitation of a feature 
+
+
+## Parameters
+### __end-point: Tweet-Search__
+#### Request
+
+| **Name** | **Method** | **Description**|
+|----------|------------|----------------|
+|`/radar/get1hradar`| GET |Returns all features of Precipitation, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
+|`/radar/get1hradar`| GET |Returns all features of Precipitation, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
+
+
