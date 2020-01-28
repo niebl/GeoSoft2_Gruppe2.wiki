@@ -1,4 +1,4 @@
-# API specifications `tweets`
+# API specifications `radar`
 
 specification formatting based on [idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html](https://idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html)
 
@@ -35,7 +35,7 @@ This Endpoint serves information of the radar data provided by DWD. Following pr
 
 | **Name** | **Method** | **Description**|
 |----------|------------|----------------|
-|`/radar/get1hradar`| GET |Returns all features of Precipitation, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
-|`/radar/get1hradar`| GET |Returns all features of Precipitation, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
+|`/radar/get1hradar`| GET |Returns all features of precipitation in the last hour, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
+|`/radar/get5mradar`| GET |Returns all features of precipitation in the last 5 minutes, optionally with a minimum and/ or maximum level of precipitation and inside a bounding box. |
 
 
