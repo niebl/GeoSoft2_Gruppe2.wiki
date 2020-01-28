@@ -1,0 +1,29 @@
+# API specifications `tweets`
+
+specification formatting based on [idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html](https://idratherbewriting.com/learnapidoc/docapis_resource_descriptions.html)
+
+This Endpoint serves information of the radar data provided by DWD. Following products RX and RY from the DWD are used. We cached the data by R-Plumber which provide us with information. It provides a feature set of precipitation data from Germany.
+
+## Resource Descriptions
+  ### Available Methods
+  * The API to retrieve precipitation features `/radar/get1hRadar` and `/radar/get5mRadar`:
+
+|**method**|**path**|
+  |------|-----|
+  |  GET | `/radar/get1hRadar` |
+  |  GET | `/radar/get1hRadar` |
+
+
+* #### GET `/radar/get1hRadar`  
+  Returns a gejson of a feature group with information about the precipitation in the last one hour.
+
+  Allows to search in a Bounding box. 
+  Allows to get a minimum level of precipitation.
+  Allows to get a maximum level of precipitation.
+
+  **Parameters**
+
+  these filters are used on the searched data in the listed order.
+  * `bbox` the geographical boundaries in which the tweets are located (WGS84).
+  * `min` the minimum level of precipitation of a feature 
+  * `max` the maximum level of precipitation of a feature 
