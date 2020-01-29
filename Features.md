@@ -46,3 +46,10 @@ The side bar offer various operation possibilities:
   - Show L-Function
   - Show G-Function
 * Toggle Tweet-Browser
+
+## Demo Page
+The Demo page is a feature that contains historic data and allows the user to get familiar with the way to use the application
+
+### Layer Selection
+This is the only difference to the main page as the user is able to select historic radar data instead of up-to-date data.
+All other features of the main page are usable as the tweets are as well historic and created.
