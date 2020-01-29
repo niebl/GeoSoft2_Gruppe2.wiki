@@ -28,4 +28,7 @@ The navigation bar includes these options:
 
 ### Side Bar Features
 The side bar offer various operation possibilities:
- 
+* Update URL coordinates
+* Toggle parameter options with following options:
+  - a
+  - a
