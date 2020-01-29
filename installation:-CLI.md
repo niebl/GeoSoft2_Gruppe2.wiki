@@ -22,6 +22,9 @@ npm install
 mongo
 ```
 
+* open the `plumber.R` with R-studio, install all needed libraries, and start it with
+`plumb(file={filepath of plumber.R}')$run(port=8000)`
+
 * Go back to the first command line
 > create a package.json file, and run the application
 
