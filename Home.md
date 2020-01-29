@@ -29,8 +29,9 @@ For testing:
 * <a href ="https://jmeter.apache.org/download_jmeter.cgi">JMeter</a>
 
 ### Installing
-[installing within CLI](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/installation:-CLI)
-[installing within Docker](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/installation:-Docker)
+* [installing within CLI](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/installation:-CLI)
+
+* [installing within Docker](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/installation:-Docker)
 
 ### Example
 Beispielbild der App
