@@ -7,6 +7,12 @@ This is the index page of the Wiki for the project of Group 2 - GeosoftwareII, t
 # TweetYourBeacon
 GEOmergency is a server-based application used to get an overview of extreme weather events in Germany, including context-relevant posts by Twitter users in affected areas.
 
+## API-specification
+public:
+* [tweets](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-tweets)
+* [weather](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-weather)
+* [status](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-status)
+
 ## Getting started
 These instructions will guide you to get the application running on your local machine
 
@@ -47,10 +53,3 @@ and open the jmeter.bat file
 * Dorian
 * Marius
 * Rene
- 
-
-## API-specification
-public:
-* [tweets](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-tweets)
-* [weather](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-weather)
-* [status](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/api%E2%80%90specification-%E2%80%90-status)
