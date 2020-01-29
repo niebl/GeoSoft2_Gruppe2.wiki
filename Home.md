@@ -34,8 +34,7 @@ For testing:
 * [installing within Docker](https://github.com/Dingensen/GeoSoft2_Gruppe2/wiki/installation:-Docker)
 
 ### Example
-Beispielbild der App
-
+<a><img src="https://github.com/Dingensen/GeoSoft2_Gruppe2/blob/master/Beispielbild.png" width="480" height="240"></a>
 
 ### Testing
 Instructions to test the running application
