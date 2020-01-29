@@ -90,3 +90,13 @@ note: insert your twitter api-keys at the given tags
 * run `docker-compose up`
 
 * access the site on `localhost:3000/geomergency`
+
+<hr>
+
+alternatively the docker-images may be created from scratch from the docker-branch. for that execute
+
+`docker build -t geomergency-app .` and
+
+`docker build -t geomergency-plumber ./docker-plumber`
+
+inside the home directory of the branch
