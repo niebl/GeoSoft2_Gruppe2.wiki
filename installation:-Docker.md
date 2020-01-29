@@ -97,6 +97,6 @@ alternatively the docker-images may be created from scratch from the docker-bran
 
 `docker build -t geomergency-app .` and
 
-`docker build -t geomergency-plumber ./docker-plumber`
+`docker build -t geomergency-plumber ./plumber-docker`
 
 inside the home directory of the branch
