@@ -2,7 +2,7 @@
 
 ## Parameters
 * Users         : 500
-* Time          : 10 min
+* Time          : 20 min
 * Requests/User : 5
 * Request Delay : 1.5 - 6 sec
 
